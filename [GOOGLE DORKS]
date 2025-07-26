@@ -29,6 +29,7 @@ inurl:google.com
 inanchor:google.com
 
 link:google.com
+ip:"192.168.1.0"
 
 "ssh" or "@login/password”
 
