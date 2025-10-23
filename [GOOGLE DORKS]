@@ -32,7 +32,7 @@ link:google.com
 ip:"192.168.1.0"
 
 "ssh" or "@login/password”
-
+inurl:/proc/self/cwd
 “-” Remove algo da pesquisa
 
 ext: busca por extenção de arquivos
