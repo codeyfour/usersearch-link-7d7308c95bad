@@ -30,6 +30,7 @@ inanchor:google.com
 
 link:google.com
 ip:"192.168.1.0"
+inurl:/proc/self/cwd
 
 "ssh" or "@login/password”
 inurl:/proc/self/cwd
