@@ -5,3 +5,5 @@ O teste de intrusão do inglês Penetration Test ou pentest, também traduzido c
 
 **“esta é uma receita clara para o desastre”**
 Carl Sagan.
+
+http://www.pentest-standard.org/index.php/Main_Page --> O padrão de execução de testes de penetração.
