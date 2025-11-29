@@ -96,7 +96,7 @@ apresenta um nível de vulnerabilidade muito maior.
 └──╼ $traceroute google.com.br -w 1 --> Indica que quero um segundo de resposta.
 
 ┌─[✗]─[root@parrot]─[~]
-└──╼ $traceroute agetelecom.com.br -w 5 --> Quanto maior o tempo de resposta melhor para não
+└──╼ $traceroute teste.com.br -w 5 --> Quanto maior o tempo de resposta melhor para não
 confundir com os pacotes decrementados.
 
 ┌─[✗]─[root@parrot]─[~]
