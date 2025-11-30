@@ -1,4 +1,6 @@
 apt install seclists --> Worlists.
 apt install subfinder --> DNS Passivo.
 apt install jq --> Parser json -> curl -s  https://crt.sh/json?q=site.com.br | jq -r '.[].name_value' | sort -u
+cat cat-dns-all.1 | sed 's/^/staging./' > wordlist2
+
 
