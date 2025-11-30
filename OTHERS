@@ -1,2 +1,4 @@
 apt install seclists --> Worlists.
 apt install subfinder --> DNS Passivo.
+apt install jq Parser XML -> curl -s  https://crt.sh/json?q=site.com.br | jq
+
