@@ -3,6 +3,7 @@ apt install subfinder --> DNS Passivo.
 subfinder -d corpnetwork.com.br  
 subfinder -d corpnetwork.com.br -ls --> sources
 subfinder -d corpnetwork.com.br -cs --> adress
+subfinder -d corpnetwork.com.br -silent
 
 
 https://github.com/ricardolongatto/catlists/blob/main/cat-dns-all
@@ -13,6 +14,8 @@ for i in $(cat cat-dns-all );do host $i.corpnertwork.com.br;done | grep -v "not 
 apt install jq --> Parser json -> curl -s  "https://crt.sh/json?q=site.com.br" | jq -r '.[].name_value' | sort -u
 cat cat-dns-all.1 | sed 's/^/staging./' > wordlist2
 apt install httprobe httpx-toolkit --> Quais enderesos respondem para web.
+cat subs | httprobe
+
 wildcard
 
 
