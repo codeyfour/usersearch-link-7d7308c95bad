@@ -5,4 +5,5 @@ cat cat-dns-all.1 | sed 's/^/staging./' > wordlist2
 apt install httprobe httpx-toolkit --> Quais enderesos respondem para web.
 wildcard
 https://github.com/ricardolongatto/catlists/blob/main/cat-dns-all
+gobuster  dns --domain corpnetwork.com.br -w cat-dns-all.1 
 
