@@ -1,5 +1,10 @@
 apt install seclists --> Worlists.
 apt install subfinder --> DNS Passivo.
+subfinder -d corpnetwork.com.br  
+subfinder -d corpnetwork.com.br -ls --> sources
+subfinder -d corpnetwork.com.br -cs --> adress
+
+
 https://github.com/ricardolongatto/catlists/blob/main/cat-dns-all
 gobuster  dns --domain corpnetwork.com.br -w cat-dns-all.1 
 gobuster  dns --domain corpnetwork.com.br -w cat-dns-all.1 --no-error
