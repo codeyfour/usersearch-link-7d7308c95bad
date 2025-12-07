@@ -15,7 +15,9 @@ apt install jq --> Parser json -> curl -s  "https://crt.sh/json?q=site.com.br" |
 cat cat-dns-all.1 | sed 's/^/staging./' > wordlist2
 apt install httprobe httpx-toolkit --> Quais enderesos respondem para web.
 cat subs | httprobe
-httpx-toolkit -l subsdomain  
+httpx-toolkit -l subsdomain 
+httpx-toolkit -l subsdomain -silent -ip
+
 
 wildcard
 
