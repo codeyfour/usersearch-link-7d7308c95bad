@@ -18,6 +18,9 @@ cat subs | httprobe
 httpx-toolkit -l subsdomain 
 httpx-toolkit -l subsdomain -silent -ip
 
+wafw00f https://staging.crm.corpnetwork.com.br 
+
+
 
 wildcard
 
