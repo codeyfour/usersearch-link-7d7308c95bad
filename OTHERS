@@ -19,6 +19,8 @@ httpx-toolkit -l subsdomain
 httpx-toolkit -l subsdomain -silent -ip
 
 wafw00f https://staging.crm.corpnetwork.com.br 
+└─# gobuster dir -u wdsapp.corpnetwork.com.br -w /usr/share/seclists/Discovery/Web-Content/common.txt 
+
 
 
 
