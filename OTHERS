@@ -22,6 +22,8 @@ wafw00f https://staging.crm.corpnetwork.com.br
 └─# gobuster dir -u wdsapp.corpnetwork.com.br -w /usr/share/seclists/Discovery/Web-Content/common.txt 
 gobuster dir -u wdsapp.corpnetwork.com.br -w /usr/share/seclists/Discovery/Web-Content/common.txt -a " Mozilla/5.0 (X11; Linux x86_64; rv:140.0) Gecko/0123456789 Firefox/140.0" 
 
+ curl -X --head I https://127.0.0.7
+
 https://xssnow.in/ --> XSSNow The Ultimate XSS Payload Database 
 
 
